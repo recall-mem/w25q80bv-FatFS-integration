@@ -46,7 +46,7 @@ void spi1_transmit_msg(uint8_t *buffer, uint32_t size);
 
 void spi1_clear_ovr();
 
-inline void cs_high()
+static inline void cs_high()
 {
 	// Change it if you use different pin
 	// PA4 HIGH
@@ -54,7 +54,7 @@ inline void cs_high()
 }
 
 
-inline void cs_low()
+static inline void cs_low()
 {
 	// Change it if you use different pin
 	// PA4 LOW
